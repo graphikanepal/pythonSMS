@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/dashboard.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css">
+    <title>Document</title>
+</head>
+<body class="dbody">
+
+    <!-- <p><a href="/logout">Logout</a></p> -->
+<!-- Navbar -->
+    <div class="navbar">
+        <div class="navbar_top_logo">
+            Management
+        </div>
+
+
+    </div>
+
+
+    <div class="main_display">
+<!-- Search Bar -->
+        <div class="topBar">
+            <input type="search" placeholder="Search...">
+
+            <div class="topBar_list">
+                <button>Admin</button>
+                <button>Students</button>
+                <button>Teachers</button>
+            </div>
+
+            <button class="yearBTN">2025/26 Year</button>
+        </div>
+
+<!-- Middle Box -->
+        <div class="middle">
+
+<!-- Middle Top box -->
+            <div class="middle_top">
+                <h4>
+                    Dashboard <br>
+                    <span>Welcome! Here is your overview.</span>
+                </h4>
+
+                <div class="middle_top_btn">
+                    <button class="expData">
+                        <i class="fa-solid fa-download"></i>
+                        Export Data
+                    </button>
+
+                    <button class="addStudent">
+                        <i class="fa-solid fa-user-plus"></i>
+                        Add Student
+                    </button>
+                </div>
+            </div>
+<!-- Middle First Box -->
+            <div class="middle_first">
+                <div class="middle_box">
+                    <div class="middle_box_top">
+                        <div class="box_top_left">
+                            <h4>Total Students</h4>
+                            <h2>
+                                0000
+                            </h2>
+                        </div>
+
+                        <div class="box_top_right">
+                            <i class="fa-solid fa-user-graduate"></i>
+                        </div>
+                    </div>
+
+                    <div class="middle_box_btm">
+                        <p class="present">
+                            Present : 
+                            <span>0000</span>
+                        </p>
+                        <p class="absent">
+                            Absent :
+                            <span>0000</span>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="middle_box">
+                    <div class="middle_box_top">
+                        <div class="box_top_left">
+                            <h4>Total Teachers</h4>
+                            <h2>
+                                0000
+                            </h2>
+                        </div>
+
+                        <div class="box_top_right">
+                            <i class="fa-solid fa-chalkboard-user"></i>
+                        </div>
+                    </div>
+
+                    <div class="middle_box_btm">
+                        <p class="present">
+                            Present : 
+                            <span>0000</span>
+                        </p>
+                        <p class="absent">
+                            Absent :
+                            <span>0000</span>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="middle_box">
+                    <div class="middle_box_top">
+                        <div class="box_top_left">
+                            <h4>Total Classes</h4>
+                            <h2>
+                                0000
+                            </h2>
+                        </div>
+
+                        <div class="box_top_right">
+                            <i class="fa-solid fa-book"></i>
+                        </div>
+                    </div>
+
+                    <div class="middle_box_btm">
+                        <p class="present">
+                            Sections :
+                        </p>
+                    </div>
+                </div>
+
+                <div class="middle_box">
+                    <div class="middle_box_top">
+                        <div class="box_top_left">
+                            <h4>System Users</h4>
+                            <h2>
+                                0000
+                            </h2>
+                        </div>
+
+                        <div class="box_top_right">
+                            <i class="fa-regular fa-user"></i>
+                        </div>
+                    </div>
+
+                    <div class="middle_box_btm">
+                        <p>
+                            Admins : 
+                            <span>0000</span>
+                        </p>
+                        <p>
+                            Staff :
+                            <span>0000</span>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="middle_box">
+                    <div class="middle_box_top">
+                        <div class="box_top_left">
+                            <h4>Delete Records</h4>
+                            <h2>
+                                0000
+                            </h2>
+                        </div>
+
+                        <div class="box_top_right">
+                            <i class="fa-solid fa-trash-can"></i>
+                        </div>
+                    </div>
+
+                    <div class="middle_box_btm">
+                        <p>
+                            Last : 
+                            <span>Today 00:00 AM</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+
+            <h4>
+                Master Control Pannel
+            </h4>
+<!-- Middle Second Box -->
+            <div class="middle_second">
+                <div class="middle_box">
+                    <div class="master_pannel_box">
+                        <div class="user_logo">
+                            <div class="logo">
+                                <i class="fa-solid fa-user-graduate"></i>
+                            </div>
+
+                            <div class="text">
+                                <h4>Student Management</h4>
+                            </div>
+                        </div>
+
+                        <div class="btm">
+                            <div class="left">
+                                <button>Add new</button>
+
+                                <button>Edit Profile</button>
+
+                                <button>Import CSV</button>
+                            </div>
+
+                            <div class="right">
+                                <button>Suspend</button>
+                                <button>Delete</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="master_pannel_box">
+                        <div class="user_logo">
+                            
+                            <div class="logo">
+                                <i class="fa-solid fa-user-gear"></i>
+                            </div>
+
+                            <div class="text">
+                                <h4>User Roles & Permissions</h4>
+                            </div>
+                        </div>
+
+                        <div class="btm">
+                            <div class="left">
+                                <button>Create Role</button>
+
+                                <button class="adim_btn">Admin Access</button>
+                                
+                               <button>Teachers Access</button>
+                                
+                            </div>
+
+                            <div class="right">
+                                <button>Full CRUD</button>
+                            </div> 
+                        </div>
+                    </div>
+
+                    <div class="master_pannel_box">
+                        <div class="user_logo">
+                            
+                            <div class="logo">
+                                <i class="fa-solid fa-person-chalkboard"></i>
+                            </div>
+
+                            <div class="text">
+                                <h4>Teacher Management</h4>
+                            </div>
+                        </div>
+
+                        <div class="btm">
+                            <div class="left">
+                                <button>Assign Classes</button>
+
+                                <button>Update Roles</button>
+
+                                <button>View Profile</button>
+                            </div>
+
+                            <div class="right">
+                                <button>Deactivate</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="master_pannel_box">
+                        <div class="user_logo">
+                            
+                            <div class="logo">
+                                <i class="fa-solid fa-school"></i>
+                            </div>
+
+                            <div class="text">
+                                <h4>Class & Section Control</h4>
+                            </div>
+                        </div>
+
+                        <div class="btm">
+                            <div class="left">
+                                <button>Assign Teacher</button>
+                                <button>Create Class</button>
+                                <button>Merge Section</button>
+                                <button>Delete Section</button>
+                                <button>Change Section</button>
+                            </div>
+
+                            <div class="right">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="master_pannel_box">
+                        <div class="user_logo">
+                            
+                            <div class="logo">
+                                <i class="fa-solid fa-book-open"></i>
+                            </div>
+
+                            <div class="text">
+                                <h4>Subject Management</h4>
+                            </div>
+                        </div>
+
+                        <div class="btm">
+                            <div class="left">
+                                <button>Add Subjects</button>
+
+                                <button>Credit Hours</button>
+
+                                <button>Assign To Class</button>
+                            </div>
+
+                            <div class="right">
+                                <button>Update Syllabus</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <h3>Attendance by Class(Today)</h3>
+<!-- Middle Third Box -->
+            <div class="middle_third">
+                <div class="left">
+                    <i class="fa-solid fa-chart-column"></i>
+                </div>
+
+                <div class="right">
+                    <h4>System Alerts</h4>
+
+                    <div class="top">
+
+                    </div>  
+                    <div class="middle">
+
+                    </div>
+                    <div class="bottom">
+
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="view_record_box">
+                <h3>Recent Records</h3>
+
+                <button>View All Records</button>
+            </div>
+<!-- Middle Fourth Box -->
+            <div class="middle_fourth">
+                <table></table>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

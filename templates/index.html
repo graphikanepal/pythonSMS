@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="main">
+        <h1>
+            <i class="fa-solid fa-right-to-bracket"></i>
+            Login 
+        </h1>
+
+        <form action="/" method="POST">
+            <strong>Username : </strong>
+            <input type="text" name="user" placeholder="Username">
+            <strong>Password : </strong>
+            <input type="password" name="pass" placeholder="Password">
+
+            <button type="submit">Login</button>
+            
+            <p>
+            Haven't loged in yet?<br>
+            <span>
+                <a href="{{ url_for('signup') }}">Sign up</a>
+            </span>
+        </p>
+        <a href="{{ url_for('dashboard') }}">
+                <button>
+                    Dashboard
+                </button>
+            </a>
+
+        <p style="color: red;">{{ error }}</p>
+        </form>
+
+        
+    </div>
+</body>
+</html>

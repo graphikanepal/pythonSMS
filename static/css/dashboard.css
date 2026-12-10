@@ -1,0 +1,316 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    transition: 0.5s;
+}
+
+.dbody{
+    display: flex;
+    justify-content: space-between;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    /* height: 100vh; */
+}
+
+.navbar{
+    width: 250px;
+    background-color: burlywood;
+}
+
+.main_display{
+    width: 1150px;
+    background-color: rgb(243, 243, 243);
+    padding: 5px 20px;
+    border: 1px solid rgb(209, 208, 208);
+    border-radius: 5px;
+
+/* Search Bar */
+    .topBar{
+        margin-bottom: 20px;
+        display: flex;
+        justify-content: space-between;
+
+        input{
+            padding: 4px;
+            outline: none;
+            border: none;
+            border-radius: 2px;
+            width: 250px;
+        }
+
+        .topBar_list{
+            display: flex;
+            justify-content: space-between;
+            width: 200px;
+
+            button{
+                border: none;
+                border-bottom: 2px solid rgb(206, 204, 204);
+                color: rgb(206, 204, 204);
+            }
+            button:hover{
+                color: rgb(37, 37, 230);
+                border-bottom: 2px solid rgb(37, 37, 230);
+            }
+        }
+
+        .yearBTN{
+            border: none;
+            background-color: rgb(54, 81, 236);
+            color: white;
+            width: 150px;
+            border-radius: 5px;
+            font-size: 11px;
+            margin-right: 75px;
+
+        }
+        .yearBTN:hover{
+            background-color: rgb(37, 37, 230);
+        }
+    }
+
+    .middle{
+        /* background-color: red; */
+    }
+
+/* Middle Top Box */
+    .middle_top{
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 10px;
+        
+        h4{
+            line-height: 12px;
+            span{
+                font-size: 12px;
+                color: grey;
+            }
+        }
+
+        .middle_top_btn{
+            button{
+                border: none;
+                background-color: rgb(54, 81, 236);
+                color: white;
+                width: 100px;
+                border-radius: 5px;
+                font-size: 11px;
+                padding: 7px;
+                margin-right: 10px;
+            }
+            button:hover{
+                background-color: rgb(37, 37, 230);
+            }
+
+            .expData{
+                background-color: white;
+                color: black;
+            }
+            .expData:hover{
+                background-color: rgb(230, 226, 226);
+            }
+        }
+    }
+
+/* Middle First box */
+    .middle_first{
+        display: flex;
+        justify-content: space-between;
+        /* background-color: cadetblue; */
+        margin-bottom: 15px;
+
+        .middle_box{
+            background-color: white;
+            width: 180px;
+            height: 100px;
+            text-align: center;
+            padding: 10px;
+            border-radius: 10px;
+
+            .middle_box_top{
+                display: flex;
+                justify-content: space-between;
+                /* margin-bottom: 20px; */
+
+                .box_top_left{
+
+                    h4{
+                        font-size: 15px;
+                        color: grey;
+                    }
+
+                    h2{
+                        margin-top: 10px;
+                        font-size: 27px;
+                        color: rgb(54, 81, 236);
+                        margin-bottom: 8px;
+                    }
+                }
+
+                .box_top_right{
+                    i{
+                        font-size: 20px;
+                        margin-top: 5px;
+                        color: rgb(54, 81, 236);
+                    }
+                    .fa-chalkboard-user{
+                        color: orange;
+                    }
+                    .fa-book{
+                        color: rgb(231, 145, 205);
+                    }
+                    .fa-user{
+                        color: rgb(32, 204, 118);
+                    }
+                    .fa-trash-can{
+                        color: rgb(255, 0, 0);
+                    }
+                }
+            }
+
+            .middle_box_btm{
+                display: flex;
+                justify-content: space-between;
+                
+                p{
+                    font-size: 12px;
+                }
+                .present{
+                    color: rgb(32, 204, 118);
+                }
+                .absent{
+                    /* margin-right: 10px; */
+                }
+            }
+        }
+    }
+
+    h4{
+        /* margin-bottom: 10px; */
+        font-size: 15px;
+    }
+/* Middle Second Box */
+    .middle_second{
+        /* background-color: rgb(112, 202, 172); */
+        
+        
+        .middle_box{
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 15px;
+            margin-top: 10px;
+            .master_pannel_box{
+                background-color: white;
+                padding: 10px;
+                width: 180px;
+                height: 160px;
+                border-radius: 10px;
+
+                .user_logo{
+
+                    .logo{
+                       i{
+                            font-size: 15px;
+                            background-color: rgb(198, 206, 255);
+                            color: blue;
+                            border-radius: 50%;
+                            width: 35px;
+                            height: 35px;
+                            display: flex;
+                            align-items: center;
+                            justify-content: center;
+                        } 
+
+                        .fa-user-gear{
+                            background-color: rgb(255, 227, 175);
+                            color: orange;
+                        }
+
+                        .fa-person-chalkboard{
+                            background-color: rgba(255, 192, 211, 0.281);
+                            color: rgb(231, 145, 205);
+                        }
+
+                        .fa-school{
+                            color: rgb(32, 204, 118);
+                            background-color: rgba(32, 204, 118, 0.281);
+                        }
+
+                        .fa-book-open{
+                            color: red;
+                            background-color: rgb(255, 196, 196);
+                        }
+                    }
+                    .text{
+                        /* font-size: 10px; */
+                        text-align: center;
+                        margin-bottom: 10px;
+                        margin-top: 5px;
+                        h4{
+                            font-size: 13px;
+                        }
+                    }
+                }
+
+                .btm{
+
+                    .left,.right{
+                        button{
+                            border: none;
+                            color: black;
+                            /* width: 70px; */
+                            border-radius: 5px;
+                            font-size: 10px;
+                            padding: 4px;
+                            margin-bottom: 5px;
+                        }
+
+                        .adim_btn{
+                            /* width: 80px; */
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+/* Middle Third Box */
+    .middle_third{
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 15px;
+
+        .left{
+            background-color: aquamarine;
+            width: 650px;
+            height: 210px;
+        }
+
+        .right{
+            background-color: pink;
+            width: 410px;
+        }
+    }
+
+/* View Record */
+    .view_record_box{
+        display: flex;
+        justify-content: space-between;
+
+        h3{
+
+        }
+
+        button{
+            border: none;
+
+        }
+    }
+
+/* Middle Fourth Box */
+    .middle_fourth{
+        table{
+            height: 150px;
+        }   
+    }
+}
